@@ -11,6 +11,22 @@
 把一位日本定制游规划师的实战经验，封装成一个可以装进 AI 智能体的技能包。
 作者在日本生活多年，做过 **50 多个团**的日本定制游规划，**全部好评**。现在把这套规划方法做成 Skill：把出行日期、人数、节奏和兴趣告诉你的 AI，它就能输出一份能直接照着走的日本自由行行程。
 
+---
+
+## English Summary
+
+A Japan travel-planning AI skill distilled from a professional custom-tour planner's real experience — lived in Japan for years, planned 50+ custom group tours, all five-star reviews.
+
+- **30 deep regional content libraries** covering all of Japan, including niche areas most guides skip
+- **Pace first**: every itinerary starts by asking your pace tier — relaxed, standard, or intensive — and is paced accordingly
+- **Restaurants locals actually rate**: picks are filtered by Tabelog, Japan's local review platform, and verified live before they land in your plan
+- **Last-minute mode**: planning less than a month out? It switches to realistic ticket-grabbing plans — checking leftover seats, watching for cancellations, and lining up same-tier alternatives
+- **Planning only**: no guiding, no booking — just a day-by-day plan you can follow directly
+
+**How to buy**: subscription ¥9.9 / 30 days on the Alipay SkillPay public shelf: https://skillpay.alipay.com/public/syou — no auto-renewal.
+
+*Note: the skill's content and output are in Chinese, and an Alipay account is required to purchase.*
+
 <p align="center"><img src="image.png" width="85%" alt="产品介绍一页图"></p>
 
 ---
