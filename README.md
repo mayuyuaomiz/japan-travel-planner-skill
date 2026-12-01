@@ -23,9 +23,9 @@ A Japan travel-planning AI skill distilled from a professional custom-tour plann
 - **Last-minute mode**: planning less than a month out? It switches to realistic ticket-grabbing plans — checking leftover seats, watching for cancellations, and lining up same-tier alternatives
 - **Planning only**: no guiding, no booking — just a day-by-day plan you can follow directly
 
-**How to buy**: subscription ¥9.9 / 30 days on the Alipay SkillPay public shelf: https://skillpay.alipay.com/public/syou — no auto-renewal.
+**How to buy (Chinese edition)**: subscription ¥9.9 / 30 days on the Alipay SkillPay public shelf: https://skillpay.alipay.com/public/syou — no auto-renewal.
 
-*Note: the skill's content and output are in Chinese, and an Alipay account is required to purchase.*
+**English edition**: a one-time-purchase file pack on Gumroad ($29.90): https://japantripplanner.gumroad.com/l/japan-trip-planner-toolkit — see the English repo: https://github.com/mayuyuaomiz/japan-trip-planner-toolkit
 
 <p align="center"><img src="image.png" width="85%" alt="产品介绍一页图"></p>
 
@@ -97,23 +97,24 @@ A Japan travel-planning AI skill distilled from a professional custom-tour plann
 | D3 | 由布院日归：汤之坪街道 + 金鳞湖，午餐丰后牛まぶし两种吃法（由布まぶし 心 3.48）；由布院之森先查余票，订不到立刻改高速巴士 |
 | D4 | 大濠公园湖边放空 + 福冈城迹，午餐海鲜丼（うお田 3.53）收尾，博多站买齐伴手礼返程 |
 
-### 东京大阪 6 天（2027 年 3 月底 · 樱花季 + 动漫巡礼 + 购物）
+### 东京 · 箱根 · 京都 · 大阪 7 天（12 月圣诞周 · 松弛节奏）
 
-东京进、大阪出，不走回头路；樱花按常年规律编排（东京先满开、大阪晚 2–4 天），最终以出发前花期预报为准。
+东京进、关西出，不走回头路；一晚箱根温泉旅馆是全程的高点，京都放慢到步行节奏，大阪收尾吃个痛快。
 
 | 天 | 亮点 |
 |---|---|
-| D1 | 抵达东京住池袋，傍晚先占目黑川夜樱，晚餐 ごはんや一芯（3.62） |
-| D2 | 上野公园早场赏樱 → 千鸟渊 → 下午秋叶原巡礼开淘，晚餐 饗 くろ喜（3.91） |
-| D3 | 买衣服主力日：里原宿、表参道 → 下北泽古着 → 夜里中野百老汇补中古周边 |
-| D4 | 移动日：新干线东京 → 大阪，车上吃駅弁不塞正餐；下午大阪城公园樱花，晚上道顿堀、心斋桥 |
-| D5 | 日本桥でんでんタウン比价下手 → 心斋桥、美国村购物，傍晚樱花机动（毛马樱之宫公园或补大阪城满开） |
-| D6 | 返程日：梅田最后补货，午餐 お好み焼 きじ 本店（3.66）收尾，预留 3 小时前往关西机场 |
+| D1 | 抵达东京：落地、安顿、一顿像样的晚餐，早休息 |
+| D2 | 上午剑道体验（全套护具）→ 下午浅草老东京，晚餐点名老铺 |
+| D3 | 移动日去箱根：浪漫特快到汤本，入住强罗花坛（含怀石晚餐+早餐）；若订满，备选小涌园天悠（每间带私汤）已写明取舍 |
+| D4 | 箱根 → 京都：东山散步 + 私人茶道体验，晚餐祇园点名店 |
+| D5 | 岚山慢游：竹林、渡月桥，不赶场 |
+| D6 | 京都 → 大阪 30 分钟：道顿堀经典吃食线，章鱼烧认准本家 |
+| D7 | 关西机场返程，预留充足时间 |
 
 完整样例 PDF（封面与每日行程页都在里面）：
 
 - [福冈圣诞 4 天行程（PDF）](%E7%A6%8F%E5%86%88%E6%A0%B7%E4%BE%8BPDF.pdf)
-- [东京大阪 6 天行程（PDF）](%E4%B8%9C%E4%BA%AC%E5%A4%A7%E9%98%AA%E6%A0%B7%E4%BE%8BPDF.pdf)
+- [东京·箱根·京都·大阪 7 天行程（PDF）](%E4%B8%9C%E4%BA%AC%E7%AE%B1%E6%A0%B9%E4%BA%AC%E9%83%BD%E5%A4%A7%E9%98%AA%E6%A0%B7%E4%BE%8BPDF.pdf)
 
 > 样例中的餐厅评分、活动日期均为生成时实时核查的结果；图片为网络图源，仅作版式演示。
 
