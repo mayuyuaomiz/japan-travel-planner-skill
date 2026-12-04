@@ -9,13 +9,13 @@
 </div>
 
 把一位日本定制游规划师的实战经验，封装成一个可以装进 AI 智能体的技能包。
-作者在日本生活多年，做过 **50 多个团**的日本定制游规划，**全部好评**。现在把这套规划方法做成 Skill：把出行日期、人数、节奏和兴趣告诉你的 AI，它就能输出一份能直接照着走的日本自由行行程。
+作者是真正下场做过日本定制游规划的真人规划师，这套方法不是纸上谈兵。把出行日期、人数、节奏和兴趣告诉你的 AI，它就能输出一份能直接照着走的日本自由行行程。
 
 ---
 
 ## English Summary
 
-A Japan travel-planning AI skill distilled from a professional custom-tour planner's real experience — lived in Japan for years, planned 50+ custom group tours, all five-star reviews.
+A Japan travel-planning AI skill distilled from a working custom-tour planner's real, hands-on experience — genuine planning know-how, not generated guesswork.
 
 - **33 deep content libraries** covering all of Japan, including niche areas most guides skip
 - **Pace first**: every itinerary starts by asking your pace tier — relaxed, standard, or intensive — and is paced accordingly
