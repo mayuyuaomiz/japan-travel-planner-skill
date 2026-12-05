@@ -26,7 +26,7 @@ A Japan travel-planning AI skill distilled from a working custom-tour planner's 
 
 **How to buy (Chinese edition)**: subscription ¥9.9 / 30 days on the Alipay SkillPay public shelf: https://skillpay.alipay.com/public/syou — no auto-renewal.
 
-**English edition**: a one-time-purchase file pack on Gumroad ($29.90): https://japantripplanner.gumroad.com/l/japan-trip-planner-toolkit — see the English repo: https://github.com/mayuyuaomiz/japan-trip-planner-toolkit
+**English edition**: a one-time-purchase file pack on Gumroad ($19.90): https://japantripplanner.gumroad.com/l/japan-trip-planner-toolkit — see the English repo: https://github.com/mayuyuaomiz/japan-trip-planner-toolkit
 
 <p align="center"><img src="image.png" width="85%" alt="产品介绍一页图"></p>
 
