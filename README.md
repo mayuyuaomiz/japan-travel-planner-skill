@@ -119,6 +119,7 @@ A Japan travel-planning AI skill distilled from a working custom-tour planner's 
 
 - [福冈圣诞 4 天行程（PDF）](%E7%A6%8F%E5%86%88%E6%A0%B7%E4%BE%8BPDF.pdf)
 - [东京·箱根·京都·大阪 7 天行程（PDF）](%E4%B8%9C%E4%BA%AC%E7%AE%B1%E6%A0%B9%E4%BA%AC%E9%83%BD%E5%A4%A7%E9%98%AA%E6%A0%B7%E4%BE%8BPDF.pdf)
+- [关西 5 天 4 夜行程（PDF，含解说）](%E4%B8%AD%E6%96%87%E6%A1%88%E4%BE%8B-%E5%85%B3%E8%A5%BF5%E6%97%A54%E5%A4%9C-%E8%A7%A3%E8%AF%B4%E7%89%88.pdf)
 
 > 样例中的餐厅评分、活动日期均为生成时实时核查的结果；图片为网络图源，仅作版式演示。
 
