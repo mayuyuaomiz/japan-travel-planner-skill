@@ -167,7 +167,7 @@ A Japan travel-planning AI skill distilled from a working custom-tour planner's 
 
 ## 说明
 
-- 当前版本：v5.3.1（2026 年 12 月 7 日更新）
+- 当前版本：v5.3.2（2026 年 12 月 8 日更新）
 - 本 Skill **只做行程规划**：不带团、不代订机票酒店、不代办签证
 - 行程中的价格、时刻、营业时间等易变信息，请以官方渠道的实时信息为准
 - 本仓库仅作公开展示，Skill 本体通过 SkillPay 订阅交付
