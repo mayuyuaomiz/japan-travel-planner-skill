@@ -4,7 +4,7 @@
 
 **A Japan travel-planning AI skill, distilled from a custom-tour planner's real experience.**
 
-![订阅制](https://img.shields.io/badge/%E8%AE%A2%E9%98%85%E5%88%B6-%C2%A59.9%20%2F%2030%20%E5%A4%A9-A63D2A) ![内容库](https://img.shields.io/badge/%E5%86%85%E5%AE%B9%E5%BA%93-33%20%E4%BB%BD%E6%B7%B1%E5%BA%A6%E5%86%85%E5%AE%B9-3A3A3A) ![智能体](https://img.shields.io/badge/%E6%99%BA%E8%83%BD%E4%BD%93-%E6%94%AF%E6%8C%81%206%20%E4%B8%AA%E4%B8%BB%E6%B5%81%E6%99%BA%E8%83%BD%E4%BD%93-3A3A3A) ![服务范围](https://img.shields.io/badge/%E6%9C%8D%E5%8A%A1%E8%8C%83%E5%9B%B4-%E5%8F%AA%E5%81%9A%E8%A7%84%E5%88%92-555555)
+![订阅制](https://img.shields.io/badge/%E8%AE%A2%E9%98%85%E5%88%B6-%C2%A59.9%20%2F%2030%20%E5%A4%A9-A63D2A) ![内容库](https://img.shields.io/badge/%E5%86%85%E5%AE%B9%E5%BA%93-50%20%E4%BB%BD%E6%B7%B1%E5%BA%A6%E5%86%85%E5%AE%B9-3A3A3A) ![智能体](https://img.shields.io/badge/%E6%99%BA%E8%83%BD%E4%BD%93-%E6%94%AF%E6%8C%81%206%20%E4%B8%AA%E4%B8%BB%E6%B5%81%E6%99%BA%E8%83%BD%E4%BD%93-3A3A3A) ![服务范围](https://img.shields.io/badge/%E6%9C%8D%E5%8A%A1%E8%8C%83%E5%9B%B4-%E5%8F%AA%E5%81%9A%E8%A7%84%E5%88%92-555555)
 
 </div>
 
@@ -17,7 +17,7 @@
 
 A Japan travel-planning AI skill distilled from a working custom-tour planner's real, hands-on experience — genuine planning know-how, not generated guesswork.
 
-- **33 deep content libraries** covering all of Japan, including niche areas most guides skip
+- **50 deep content libraries** covering all of Japan, including niche areas most guides skip
 - **Pace first**: every itinerary starts by asking your pace tier — relaxed, standard, or intensive — and is paced accordingly
 - **Restaurants locals actually rate**: picks are filtered by Tabelog, Japan's local review platform, and verified live before they land in your plan
 - **Dynamic re-planning**: change any stop or hotel and it recalculates transport, meals and budget, reports the impact before rewriting — and cancelled activities leave free time, never silently refilled
@@ -59,7 +59,7 @@ A Japan travel-planning AI skill distilled from a working custom-tour planner's 
 | 特色 | 说明 |
 |---|---|
 | 成品级行程，能直接照着走 | 每天的路线、交通衔接、停留时长都算好，出发前附一份核实清单，落地就能用 |
-| 33 份深度内容库 | 覆盖日本全国，重点是小众地区的深度——这是通用 AI 凭空写不出的部分；另含温泉与纹身、酒店房型、成熟跟团路线骨架等专题库 |
+| 50 份深度内容库 | 覆盖日本全国，重点是小众地区的深度——这是通用 AI 凭空写不出的部分；另含温泉与纹身、酒店房型、主题乐园、通讯与交通卡、保险医疗、行李支付、成熟跟团路线骨架等专题库；全库场馆门票已按官网核实补齐 |
 | 先问节奏，三档分开排 | 松弛游（每天 1–2 个核心点）/ 标准（2–3 个）/ 特种兵（4–5 个，最累的一天会标注体力警告） |
 | 餐厅按本地评价选店 | 以食べログ（Tabelog）的日本本地人评价为主筛选，评分只作过滤；生成行程时实时核查，给具体店名、评分和本地评价要点 |
 | 临行模式 | 出发前不到一个月才做攻略？Skill 会按距出发的天数切换策略——查余票、刷取消票、抢早晚场剩余时段、给同级备选，不说「等开售」这种过时话 |
@@ -72,19 +72,20 @@ A Japan travel-planning AI skill distilled from a working custom-tour planner's 
 | 区域 | 深度内容 |
 |---|---|
 | 东京 · 镰仓 · 富士山 | 9 个本地片区、机位库、富士五湖 |
-| 关东近郊 | 日光、草津温泉、鬼怒川 |
+| 关东近郊 | 日光、草津温泉、鬼怒川、横滨、镰仓 |
 | 长野 | 上高地、松本、轻井泽、户隐、中山道 |
-| 北陆 | 金泽、白川乡、高山 |
+| 北陆 | 金泽、白川乡、高山、福井 |
 | 东北 | 仙台、松岛、银山温泉、藏王、青森、秋田 |
 | 关西 | 大阪、京都 |
 | 近畿补完 | 奈良、神户、姬路、琵琶湖、熊野古道 |
 | 濑户内 | 尾道、广岛、宫岛、直岛 |
-| 中国北岸 | 冈山、仓敷、松江、出云、鸟取 |
+| 中国北岸 | 冈山、仓敷、松江、出云、鸟取、石见银山、境港 |
 | 四国 | 高松、琴平、小豆岛、松山道后、鸣门、祖谷、高知 |
 | 九州北线 | 福冈、由布院、别府、长崎、太宰府 |
 | 九州南线 | 熊本、阿苏、高千穗、鹿儿岛 |
-| 北海道 | 札幌、小樽、函馆、旭山动物园、美瑛富良野、登别洞爷湖 |
+| 北海道 | 札幌、小樽、函馆、旭山动物园、美瑛富良野、登别洞爷湖、道东（钏路、知床、阿寒） |
 | 冲绳 | 那霸、本岛、庆良间、石垣、宫古、竹富 |
+| 专题库 | 通讯网络、交通 IC 卡与票券、主题乐园、保险与医疗、行李与支付、滑雪、清酒、美术馆与建筑、温泉与纹身、酒店房型、机位库 |
 | 人群模板 | 亲子、长辈、情侣、动漫巡礼、摄影、购物、美食优先等 7 类，按同行人自动调整节奏和雷区 |
 
 ## 样例展示
@@ -165,7 +166,7 @@ A Japan travel-planning AI skill distilled from a working custom-tour planner's 
 
 ## 说明
 
-- 当前版本：v5.1.1（2026 年 12 月更新）
+- 当前版本：v5.3.1（2026 年 12 月 7 日更新）
 - 本 Skill **只做行程规划**：不带团、不代订机票酒店、不代办签证
 - 行程中的价格、时刻、营业时间等易变信息，请以官方渠道的实时信息为准
 - 本仓库仅作公开展示，Skill 本体通过 SkillPay 订阅交付
